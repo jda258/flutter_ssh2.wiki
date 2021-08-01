@@ -6,8 +6,8 @@ There are some issues with this implementation:
 
 Other options
 * [Fork of JSch by mwiede](https://github.com/mwiede/jsch)
- * Almost drop-in replacement for current JSch
- * Requires Java version 15 for some newer algroithms
+    * Almost drop-in replacement for current JSch
+    * Requires Java version 15 for some newer algroithms
 * [sshj](https://github.com/hierynomus/sshj)
- * Actively developed
- * Would require a rewrite due to the different API
+    * Actively developed
+    * Would require a rewrite due to the different API
